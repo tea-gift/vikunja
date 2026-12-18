@@ -122,5 +122,5 @@ export function getBrowserLanguage(): SupportedLocale {
 		return langKey === browserLanguage || langKey.startsWith(browserLanguage + '-')
 	}) as SupportedLocale | undefined
 
-	return language || DEFAULT_LANGUAGE
+	return language || 'zh-CN' // tea-gift: default to Simplified Chinese
 }
